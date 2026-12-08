@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T14:29:30.751Z",
+  "updatedAt": "2026-12-08T14:15:19.796Z",
   "services": [
     {
       "id": "lawn-care",
@@ -144,32 +144,35 @@
     },
     {
       "id": "junk-removal",
-      "name": "Junk Removal",
+      "name": "Small Moves, Item Delivery & Junk Removal",
       "active": true,
       "featured": false,
       "mainPriceDisplay": "Free quote",
-      "pricingNote": "Junk removal is priced by the amount and type of material. Call or book for a free quote.",
-      "shortDescription": "Fast, reliable junk removal for homes, yards and rental properties.",
-      "description": "We haul away unwanted furniture, appliances, yard waste, renovation debris and general household junk so you get your space back without the hassle.",
-      "image": "/images/junk-removal-hero.svg",
+      "pricingNote": "Priced by the size of the job and the distance. Call or book for a free quote.",
+      "shortDescription": "Small moves, store pickup and delivery, furniture and appliance moves, and junk removal with a trailer.",
+      "description": "We handle small moves, store pickup and item delivery, furniture or appliance moves, and junk removal. Tell us what needs to go and where, and we will quote it before we start.",
+      "image": "/images/junk-removal-trailer.jpg",
       "items": [
-        "Furniture and appliance removal",
-        "Yard waste and brush removal",
-        "Renovation and construction debris",
+        "Small moves",
+        "Store pickup and item delivery",
+        "Furniture or appliance moves",
+        "Junk and unwanted item removal",
+        "Yard waste and renovation debris",
         "Garage, basement and storage clear-outs",
         "Free quote before we start"
       ],
       "benefits": [
         "Free, no-obligation quote",
+        "Trailer for larger loads",
         "We do the heavy lifting",
-        "Responsible disposal",
         "Residential and rental properties",
         "Fast scheduling"
       ],
       "bookingMode": "property-size",
       "plans": [],
       "addons": [],
-      "extraPricingLines": []
+      "extraPricingLines": [],
+      "secondaryImage": "/images/junk-removal-trailer-snow.jpg"
     }
   ]
 }

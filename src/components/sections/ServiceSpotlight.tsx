@@ -106,10 +106,10 @@ export function ServiceSpotlight() {
           <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 lg:grid-cols-2 lg:px-8">
             <div>
               <span className="mb-4 inline-block rounded-full bg-electric/15 px-4 py-1.5 text-xs font-bold tracking-wider text-electric uppercase">
-                Junk Removal
+                Small Moves & Junk Removal
               </span>
               <h2 className="chrome-text font-heading text-4xl font-bold italic uppercase md:text-6xl">
-                We Haul It. You Relax.
+                We Move It. We Haul It.
               </h2>
               <p className="mt-5 max-w-xl text-lg leading-relaxed text-ice/75">{junk.description}</p>
               <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -123,6 +123,12 @@ export function ServiceSpotlight() {
                 </PhoneLink>
               </div>
             </div>
+            <div className="space-y-4">
+            {junkCatalog?.image && (
+              <div className="relative aspect-[16/9] overflow-hidden rounded-2xl">
+                <Image src={junkCatalog.image} alt="Small moves and junk removal with a trailer" fill className="object-cover" sizes="(max-width:1024px) 100vw, 40vw" />
+              </div>
+            )}
             <ul className="grid gap-3 sm:grid-cols-2">
               {junk.items.map((item) => (
                 <li
@@ -134,6 +140,7 @@ export function ServiceSpotlight() {
                 </li>
               ))}
             </ul>
+            </div>
           </div>
         </section>
       )}

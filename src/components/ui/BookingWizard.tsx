@@ -80,9 +80,9 @@ function BedroomSelector({
 /** Wording for the free-text detail step of services that are not priced by plan. */
 const DETAIL_COPY: Record<string, { label: string; placeholder: string; summary: string }> = {
   "junk-removal": {
-    label: "What needs to be removed?",
-    placeholder: "e.g. old couch, fridge, garage clear-out, 6 bags of yard waste",
-    summary: "Items to remove",
+    label: "What do you need moved, picked up or removed?",
+    placeholder: "e.g. store pickup of a couch, fridge move across town, small move, garage clear-out",
+    summary: "Items / job details",
   },
 };
 const DEFAULT_DETAIL_COPY = {

@@ -9,6 +9,6 @@ export const navLinks = [
 
 export const serviceLinks = [
   { href: "/services#snow-removal", label: "Snow Removal" },
-  { href: "/services#junk-removal", label: "Junk Removal" },
+  { href: "/services#junk-removal", label: "Small Moves & Junk Removal" },
   { href: "/services#lawn-care", label: "Lawn Care" },
 ] as const;
