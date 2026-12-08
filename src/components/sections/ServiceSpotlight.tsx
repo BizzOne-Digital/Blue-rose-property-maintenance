@@ -140,6 +140,11 @@ export function ServiceSpotlight() {
                 </li>
               ))}
             </ul>
+            {junkCatalog?.secondaryImage && (
+              <div className="relative aspect-[16/9] overflow-hidden rounded-2xl">
+                <Image src={junkCatalog.secondaryImage} alt="Furniture move and junk removal with a trailer" fill className="object-cover" sizes="(max-width:1024px) 100vw, 40vw" />
+              </div>
+            )}
             </div>
           </div>
         </section>

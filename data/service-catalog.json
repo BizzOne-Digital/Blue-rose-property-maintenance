@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:15:19.796Z",
+  "updatedAt": "2026-12-08T18:43:35.982Z",
   "services": [
     {
       "id": "lawn-care",
@@ -151,7 +151,7 @@
       "pricingNote": "Priced by the size of the job and the distance. Call or book for a free quote.",
       "shortDescription": "Small moves, store pickup and delivery, furniture and appliance moves, and junk removal with a trailer.",
       "description": "We handle small moves, store pickup and item delivery, furniture or appliance moves, and junk removal. Tell us what needs to go and where, and we will quote it before we start.",
-      "image": "/images/junk-removal-trailer.jpg",
+      "image": "/images/junk-removal-trailer-snow.jpg",
       "items": [
         "Small moves",
         "Store pickup and item delivery",
@@ -172,7 +172,7 @@
       "plans": [],
       "addons": [],
       "extraPricingLines": [],
-      "secondaryImage": "/images/junk-removal-trailer-snow.jpg"
+      "secondaryImage": "/images/junk-removal-trailer.jpg"
     }
   ]
 }
